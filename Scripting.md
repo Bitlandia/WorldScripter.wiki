@@ -3,6 +3,7 @@ There are some very basic guidelines to scripting.
 2. Any console command can be run, how ever C# commands cannot be run.
 
 For example, here is a script that shows up as "Portal Radio", which creates an mesh, adds a rigid body and adds a sound file:
+
     name-Portal Radio
     create portalradio/model.obj 0 10 0 1 1 1 portalradio 0
     add_comp portalradio rigidbody
