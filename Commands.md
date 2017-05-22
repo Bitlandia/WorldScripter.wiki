@@ -1,4 +1,4 @@
-Here is a list of all the commands you can use in the console or in your scripts, and how to use them. For where to put files, see [[Paths|Paths]].
+Here is a list of all the commands you can use in the console or in your scripts, and how to use them. For where to put files, and what types of file to use, see [[Paths and Files|Paths and Files]].
 # create
 create (primitive or path to obj file) (x) (y) (z) (scalex) (scaley) (scalez) (name) [(only if mesh) skin depth]
 
