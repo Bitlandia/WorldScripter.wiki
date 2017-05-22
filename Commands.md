@@ -1,8 +1,12 @@
-Here is a list of all the commands you can use in the console or in your scripts, and how to use them. For where to put files, and what types of file to use, see [[Paths and Files|Paths and Files]].
+Here is a list of all the commands you can use in the console or in your scripts, and how to use them. For where to put files, and what types of file to use, see [[Paths and Files|Paths and Files]]. Some commands may only work in the latest commit.
 # create
 create (primitive or path to obj file) (x) (y) (z) (scalex) (scaley) (scalez) (name) [(only if mesh) skin depth]
 
 Creates an object. If your are using a .obj mesh, you should try 0 on skin depth first, then start from 0.01 and up.
+# create_raycast
+create_raycast (primitive or path to obj file) (scalex) (scaley) (scalez) (name) [(only if mesh) skin depth]
+
+Creates an object where the camera is looking. If your are using a .obj mesh, you should try 0 on skin depth first, then start from 0.01 and up.
 # list
 List takes no arguments.
 
