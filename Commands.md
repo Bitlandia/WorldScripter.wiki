@@ -1,16 +1,62 @@
-Here is a list of all the commands you can use in the console or in your scripts.
-* create
-* list
-* color
-* destroy
-* echo
-* run
-* rotate
-* scale
-* add_texture
-* del_texture
-* add_comp
-* del_comp
-* add_sound
-* del_sound
-* clear
+Here is a list of all the commands you can use in the console or in your scripts, and how to use them. For where to put files, see [[Paths|Paths]].
+# create
+create (primitive or path to obj file) (x) (y) (z) (scalex) (scaley) (scalez) (name) [(only if mesh) skin depth]
+
+Creates an object. If your are using a .obj mesh, you should try 0 on skin depth first, then start from 0.01 and up.
+# list
+List takes no arguments.
+
+List takes all objects and their locations, and prints them to the console.
+# color
+color (name of obj) (r) (g) (b)
+
+Colors an object.
+
+# destroy
+destroy (name of obj)
+
+Destroys an object.
+# echo
+echo (string)
+
+Prints a string to console.
+# run
+run (script path)
+
+Runs a script.
+# rotate
+rotate (name of object) (x) (y) (z)
+
+Rotates an object.
+# scale
+scale (name of object) (x) (y) (z)
+
+Rotates an object.
+# add_texture
+add_texture (name of object) (path to texture)
+
+Adds a texture to an object.
+# del_texture
+del_texture (name of object)
+
+Removes a texture from an object.
+# add_comp
+add_texture (name of object) (name of component)
+
+Adds a component (ex: rigidbody) to an object.
+# del_comp
+del_comp (name of object) (name of component)
+
+Removes a component from an object.
+# add_sound
+add_texture (name of object) (path to sound)
+
+Adds a sound to an object.
+# del_sound
+del_sound (name of object)
+
+Removes a sound from an object.
+# clear
+Clear takes no arguments.
+
+Clears all objects in the map.
