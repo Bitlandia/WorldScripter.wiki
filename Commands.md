@@ -53,7 +53,7 @@ del_comp (name of object) (name of component)
 
 Removes a component from an object.
 # add_sound
-add_texture (name of object) (path to sound)
+add_sound (name of object) (path to sound)
 
 Adds a sound to an object.
 # del_sound
@@ -68,3 +68,11 @@ Clears all objects in the map.
 add_particle (name of object) (path to texture)
 
 Adds a particle to an object.
+# add_button
+add_button (name of object) (command, can have spaces)
+
+Makes an object trigger an command when E is pressed on it.
+# del_button
+del_button (name of object)
+
+Makes an object no longer be a button
