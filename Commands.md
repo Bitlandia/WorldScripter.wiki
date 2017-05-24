@@ -64,3 +64,7 @@ Removes a sound from an object.
 Clear takes no arguments.
 
 Clears all objects in the map.
+# add_particle
+add_particle (name of object) (path to texture)
+
+Adds a particle to an object.
