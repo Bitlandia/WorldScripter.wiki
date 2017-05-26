@@ -69,13 +69,17 @@ add_particle (name of object) (path to texture)
 
 Adds a particle to an object.
 ## add_button
-add_button (name of object) (command, can have spaces)
+add_button (name of object) (command, can have spaces) or add_button (name of object) (command1,command2,command3,...)
 
-Makes an object trigger an command when E is pressed on it.
+Makes an object trigger a command or commands when E is pressed on it.
 ## del_button
 del_button (name of object)
 
 Makes an object no longer be a button
+## add_sound_local
+add_sound_local (path to sound)
+
+Makes the player play a sound.
 # Button Only
 ## self_destruct
 self_destruct takes no arguments.
