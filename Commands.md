@@ -85,3 +85,7 @@ Makes the player play a sound.
 self_destruct takes no arguments.
 
 Destroys the object the button was triggered on.
+## replace_with
+replace_with (primitive or path to obj file) [(only if mesh) skin depth]
+
+Replaces an object with a different object.
